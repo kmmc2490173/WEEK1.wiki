@@ -1,0 +1,326 @@
+= CSS
+
+== 表示法:
+
+=== 1.直接放
+
+----
+<p style="color:blue">Hello world</p>
+
+----
+
+=== 2.統一
+
+⇓ 將 p 放在 < style > 裡，表示所有< p > 的格式。
+
+
+----
+<style>
+p {
+  text-align: center;
+  color: red;
+} 
+</style>
+<body>
+
+<p>Hello World!</p>
+
+</body>
+----
+
+=== 3.選擇器
+
+放在 < style > 裡，一個井號，後加該元素ID。
+
+*注意元素ID在頁面中是唯一的*
+----
+
+<style>
+#para1 {
+  text-align: center;
+  color: red;
+}
+</style>
+<body>
+
+<p id="para1">Hello World!</p>
+
+</body>
+----
+
+類選擇器
+
+放在 < style > 裡。
+
+• 後接類名，表所有都適用。
+
+p • 後接類名，表只有 p 適用。
+
+用class引用。
+----
+<style>
+p.center {
+  text-align: center;
+  color: red;
+}
+
+p.large {
+  font-size: 300%;
+}
+</style>
+<body>
+
+<p class="center">Hello World!</p>
+<p class="center large">Hello World!</p> 
+
+</body>
+----
+
+通用選擇器
+
+放在 < style > 裡。
+
+∗ 表所有接可直接套用。
+
+----
+<style>
+* {
+  text-align: center;
+  color: blue;
+}
+</style>
+----
+
+分組選擇器
+
+可將具有相同樣式定義的元素分組合併。
+----
+<style>
+h1 {
+  text-align: center;
+  color: red;
+}
+
+h2 {
+  text-align: center;
+  color: red;
+}
+
+p {
+  text-align: center;
+  color: red;
+}
+</style>
+
+----
+
+== 註釋:
+
+放置在 < style > 元素內，以開頭 ⁄ ∗ 和結尾 ∗ ⁄
+
+放置在 < body > 元素內，以開頭 <!−−和結尾−−>
+----
+<style>
+/* 我是註釋 */
+p {
+  color: red;  /* 我是註釋 */
+}
+</style>
+<body>
+<p>Hello World!</p>
+<!-- 我是註釋 -->
+</body>
+----
+
+== 圖片背景:
+
+background-image屬性指定要用作元素背景的圖像。
+
+默認情況下，該background-image屬性在水平和垂直方向上重複圖像，以使其覆蓋整個元素。
+
+=== 整版背景
+
+----
+<style>
+body {
+  background-image: url("paper.gif");
+}
+</style>
+----
+
+=== < p > 的背景
+
+----
+<style>
+p {
+  background-image: url("paper.gif");
+}
+</style>
+----
+
+=== 圖像僅水平重複
+
+----
+<style>
+body {
+  background-image: url("gradient_bg.png");
+  background-repeat: repeat-x;
+}
+</style>
+----
+
+=== 圖像僅垂直重複
+
+----
+<style>
+body {
+  background-image: url("gradient_bg.png");
+  background-repeat: no-repeat;
+}
+</style>
+----
+
+=== 指定圖像位置
+
+----
+<style>
+body {
+  background-image: url("gradient_bg.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+</style>
+----
+
+=== 背景附加
+
+----
+<style>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: fixed;
+}
+</style>
+----
+
+=== 簡寫屬性
+
+縮短代碼，也可以在一個屬性中指定所有背景屬性。
+
+----
+<style>
+body {
+  background-color: #ffffff;
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+</style>
+----
+
+== 文字
+
+=== 文字裝飾
+
+text-decoration屬性用於設置或刪除文本裝飾。
+
+* none -刪除下劃線。
+
+* overline -上方劃線。
+
+* line-through -中間劃線。
+
+* underline -下方劃線。
+
+=== 文字轉換
+
+該text-transform屬性用於在文本中指定大寫和小寫字母。
+
+它可用於將所有內容轉換為大寫或小寫字母，或將每個單詞的首字母大寫。
+
+* uppercase -轉大寫。
+
+* lowercase -轉小寫。
+
+* capitalize -自首大寫。
+
+=== 文字間距
+
+文字縮進
+
+text-indent屬性用於指定文本第一行的縮進。
+
+----
+p {
+  text-indent: 50px;
+}
+----
+
+字母間距
+
+letter-spacing屬性用於指定文本中字符之間的間隔。
+
+----
+h1 {
+  letter-spacing: 5px;
+}
+
+h2 {
+  letter-spacing: -5px;
+}
+----
+
+線高
+
+line-height屬性用於指定行之間的間隔。
+
+----
+p.small {
+  line-height: 0.3;
+}
+
+p.big {
+  line-height: 2.5;
+}
+----
+
+字間距
+
+word-spacing屬性用於指定文本中單詞之間的間隔。
+
+----
+h1 {
+  word-spacing: 10px;
+}
+
+h2 {
+  word-spacing: -5px;
+}
+----
+
+空白空間
+
+white-space屬性指定如何處理元素內部的空格。
+
+----
+p {
+  white-space: nowrap;
+}
+----
+
+=== 文字陰影
+
+text-shadow屬性為文本添加陰影。
+
+水平陰影 垂直陰影 模糊 顏色
+
+----
+h1 {
+  text-shadow: 4px 4px 3px red;
+}
+----
+
+== 連結
+
