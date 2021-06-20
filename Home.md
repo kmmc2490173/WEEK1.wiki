@@ -17,7 +17,7 @@
 | 第十周筆記  | [Note_8](https://github.com/kmmc2490173/WEEK1/wiki/Note_8)  |
 | 第十一周筆記  | [Note_9](https://github.com/kmmc2490173/WEEK1/wiki/Note_9)|
 | 第十二周筆記  | [Note_10](https://github.com/kmmc2490173/WEEK1/wiki/Note_10)|
-| 第十三周筆記  | DDDDDDDDDDDDDDDDD  |
-| 第十四周筆記  | DDDDDDDDDDDDDDDDD  |
-| 第十五周筆記  | DDDDDDDDDDDDDDDDD  |
-| 第十六周筆記  | DDDDDDDDDDDDDDDDD  |
+| 第十三周筆記  | [Note_11](https://github.com/kmmc2490173/WEEK1/wiki/Note_11)|
+| 第十四周筆記  | [Note_12](https://github.com/kmmc2490173/WEEK1/wiki/Note_12)|
+| 第十五周筆記  | [Note_13](https://github.com/kmmc2490173/WEEK1/wiki/Note_13)  |
+| 第十六周筆記  | [Note_14](https://github.com/kmmc2490173/WEEK1/wiki/Note_14)|
