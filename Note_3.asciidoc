@@ -324,3 +324,146 @@ h1 {
 
 == 連結
 
+----
+a {
+  color: hotpink;
+}
+----
+
+=== 連結樣式
+
+* a:link -正常的，未訪問的鏈接。
+
+* a:visited -用戶訪問過的鏈接。
+
+* a:hover -用戶將鼠標懸停在鏈接上時的鏈接。
+
+* a:active -點擊後的鏈接。
+
+----
+a:link {
+  color: red;
+}
+
+a:visited {
+  color: green;
+}
+
+a:hover {
+  color: hotpink;
+}
+
+a:active {
+  color: yellow;
+}
+----
+
+=== 文字裝飾
+
+----
+a:link {
+  text-decoration: none;
+}
+----
+
+=== 背景顏色
+
+----
+a:link {
+  background-color: yellow;
+}
+----
+
+=== 連結按鈕
+
+組合了多個CSS屬性以將鏈接顯示為框/按鈕。
+
+----
+a:link, a:visited {
+  background-color: pink;
+  color: white;
+  padding: 20px 40px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: red;
+}
+----
+
+== 列表
+
+在HTML中，列表主要有兩種類型：
+
+* 無序列表<ul>-列表項用項目符號標記。
+
+* 有序列表<ol>-列表項用數字或字母標記。
+
+ 
+
+CSS列表屬性使您可以：
+
+* 為有序列表設置不同的列表項標記。
+
+* 為無序列表設置不同的列表項標記。
+
+* 將圖像設置為列表項標記。
+
+* 向列表和列表項添加背景色。
+
+=== 各種標記
+
+----
+ul.a {
+  list-style-type: circle;
+} /*圓點*/
+
+ul.b {
+  list-style-type: square;
+} /*方塊*/
+
+ol.c {
+  list-style-type: upper-roman;
+} /*羅馬數字*/
+
+ol.d {
+  list-style-type: lower-alpha;
+} /*abc*/
+----
+
+=== 圖像標記
+
+----
+ul {
+  list-style-image: url('sqpurple.gif');
+}
+----
+
+== 顏色
+
+添加到<ol>或lt;ul>標記的所有內容都會影響整個列表，而添加到lt;li>標記的屬性將影響單個列表項。
+
+----
+  background: #ff9999;
+  padding: 30px;
+}
+
+ul {
+  background: #3399ff;
+  padding: 25px;
+}
+
+ol li {
+  background: #ffe5e5;
+  padding: 10px;
+  margin-left: 45px;
+}
+
+ul li {
+  background: #cce5ff;
+  margin: 15px;
+}
+----
+
