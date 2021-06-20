@@ -1,0 +1,229 @@
+= 超連結
+
+== 屬性
+----
+<a href=”https:……….”></a>  //a代表超連結， href = hyper link reference
+
+<html lang=”en-US”>//指定語言:英文
+
+<p title=”….”>000</p> || <h1 title=”….”>000</h1>   //會在數標移道000時做出….的補充
+
+通常attribute後是雙引號，但想在內容(…)裡打雙引號可以在attribute後名用單引號 EX:’….”…”….’
+----
+
+== 段落
+----
+<hr/> //畫水平線，加/表示直接結束，可加可不加
+
+<br/>是換行
+
+<pre>…</pre>  //performat預格式化(不要格式化)輸入什麼出來什麼
+
+----
+
+== 元素
+----
+<h1>…</h1>第一層<h2>…</h2>第二層<h3>….以此類推
+
+<p>…</p>是段落 //會換行，在裡面換行和空白也不會換
+要在裡面空白要用&nbsp;一個空白一次
+
+----
+
+== 格式化
+----
+可以用在任何有文字的地方 :<h1>,<p>…  
+ EX : <p><em>………</em></p>
+
+<b> : 粗體    
+<strong> : 強調(的字體) 
+<i> : 斜體   
+<mark> : 標記(的字體)   
+<em> : 強調(的字體)  
+ <del> : 加刪除線
+<small> : 變小 
+<ins> : 插入字體 
+<sub> : 下標   
+<sup> : 上標   
+
+----
+
+== 引述
+----
+<blockqote cite=”http://www.........”>
+Content
+</ blockqote >  //會縮排來表示這個引用
+
+<p>…<q>…</q></p>  //<q>是行內的引用，效果是… :”…”
+
+<p>…<abbr title=”World Health Organization”>WHO</abbr>…</p>  //<abbr> 是縮寫，主要是讓顯示的WHO下面有底線表示
+
+<address>…</address>  //語意標記，會有不同字體
+
+<bdo dir=”…”>…</bdo>  //<bdo>是把整行倒過來，dir是讓…在尾句以(…)顯示
+
+<p><cite>…</cite>…</p>  //<cite>也是引用，會有不同字體
+
+
+----
+
+== 文字
+----
+大小
+有兩種表示法。
+
+< p 風格=“字體大小：50像素; ” >我大</ p > 
+< p 風格=“字體大小：300％; ” >這是一個段落。</ p >
+ 
+
+字體
+< p  style =" font-family:courier; " >這是一個段落。</ p >
+ 
+
+國際
+靠左衛星
+< p  style =" text-align:center; " >居中段落。</ p >
+ 
+
+置中
+< p  style =" text-align:center; " >居中段落。</ p >
+ 
+
+靠右衛星
+< p  style =" text-align:center; " >居中段落。</ p >
+----
+
+== 顏色
+----
+RGB
+< h1 樣式=背景色：rgb(255, 99, 71); " > ... </ h1 >
+十六進制
+< h1 樣式=背景色：#ff6347; " > ... </ h1 >
+HSL
+< h1 樣式="背景色:hsl(9, 100%, 64%); " > ... </ h1 >
+RGBA
+< h1 樣式=背景色：rgba(255, 99, 71, 0.5); " > ... </ h1 >
+HSLA
+< h1  style =" background-color:hsla(9, 100%, 64%, 0.5); " > ... </ h1 >
+----
+
+== 表格
+----
+使用HTML <table>元素定義表。
+
+使用HTML < tr >元素定義表格行。
+
+使用HTML < td > 元素定義表數據。
+
+使用HTML < th >元素定義表標題。
+
+使用HTML <caption>元素定義表格標題。
+
+使用CSSborder 屬性定義邊框。
+
+使用CSSborder-collapse屬性折疊單元格邊框。
+
+使用CSSpadding屬性為單元格添加填充。
+
+使用CSStext-align 屬性單位格文本。
+
+使用CSSborder-spacing屬性設置單元格之間的鍵。
+
+使用該colspan 屬性使一個單元格跨很多列。
+
+使用rowspan 屬性使單元格跨很多行。
+
+使用該id屬性唯一定義一個表。
+----
+
+== 列表
+----
+無序列表
+以<ul>標籤開頭，列表項均以<li>標籤開頭。
+
+< ul > 
+  < li >咖啡</ li > 
+  < li >茶</ li > 
+  < li >牛奶</ li > 
+</ ul >
+ 
+
+排序列表
+以<ol>標籤開頭，列表項均以<li>標籤開頭。
+
+< ol > 
+  < li >咖啡</ li > 
+  < li >茶</ li > 
+  < li >牛奶</ li > 
+</ ol >
+ 
+
+描述列表
+描述列表是術語列表。
+
+< dl > 標記定義。
+
+< dt > 標記定義了術語（名稱）。
+
+< dd > 標記描述各術語。
+
+< dl > 
+  < dt >咖啡</ dt > 
+  < dd > -黑色熱飲</ dd > 
+  < dt >牛奶</ dt > 
+  < dd > -白色冷飲</ dd > 
+</ dl >
+----
+
+== 內部 CSS
+內部 CSS 用於為單個 HTML 頁面定義樣式。
+
+HTML頁面的<head>部分在<style>中定義了一個內部CSS。
+
+下面的示例將所有 <h1> 元素（在該頁面上）的文本顏色設置為藍色，將所有 <p> 元素的文本顏色設置為紅色，頁面將顯示為“粉藍色”的背景色。
+----
+<!DOCTYPE html >
+ < html > 
+< head > 
+< style > 
+body { background-color : powderblue;}
+ h1    { color : blue;}
+ p     { color : red;}
+ </ style > 
+</ head > 
+< body >
+
+< h1 >這是一個標題</ h1 > 
+< p >這是一個段落。</ p >
+
+</正文> 
+</ html >
+----
+
+== 外部 CSS
+
+外部樣式表用於定義許多 HTML 頁面的樣式。
+
+要使用外部樣式表，請在
+
+很多HTML頁面的部分中添加了菜單其的鏈接。
+
+----
+<！DOCTYPE HTML >
+ < HTML > 
+<頭部> 
+  <鏈路 相對=“樣式表” HREF =“ styles.css的” > 
+</頭> 
+<體>
+
+< h1 >這是一個標題</ h1 > 
+< p >這是一個段落。</ p >
+
+</正文> 
+</ html >
+----
+
+
+
+
+
