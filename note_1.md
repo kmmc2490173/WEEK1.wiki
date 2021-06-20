@@ -20,4 +20,5 @@ python:軟體工程與演算法、AI
 #->第一層標題
 
 、、、html 、、、->顯示html原始碼
+`https://github.com/stereomp3/wp109b/wiki/week1.md#vscode-terminal`
 
