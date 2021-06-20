@@ -1,0 +1,41 @@
+= JavaScript
+
+== 更改內文
+
+JavaScript 接受雙引號和單引號
+
+----
+document.getElementById("demo").innerHTML = "Hello JavaScript";
+
+document.getElementById('demo').innerHTML = 'Hello JavaScript';
+----
+
+== 更改圖片
+
+----
+<!DOCTYPE html >
+ < html > 
+< body >
+
+< h2 > JavaScript 能做什麼？</ h2 >
+
+< p > JavaScript 可以改變 HTML 屬性值。</ p >
+
+< p >在這種情況下，JavaScript 會更改圖像的 src（源）屬性的值。</ p >
+
+< button  onclick =" document.getElementById('myImage').src='pic_bulbon.gif' " >開燈</按鈕>
+
+< img  id =" myImage " src =" pic_bulboff.gif " style =" width:100px " >
+
+< button  onclick =" document.getElementById('myImage').src='pic_bulboff.gif' " >關燈</按鈕>
+
+</正文> 
+</ html >
+----
+
+
+    
+== 命令列:打些命令去執行 視窗:有按鈕可以點
+
+        console.log -- 顯示文字
+        var -- 變數
