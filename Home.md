@@ -5,15 +5,15 @@
 | 學生  | 林鋐彰  |
 | 學號  | 110713334  |
 | 科系  | 建築三  |
-| 第一周筆記  | DDDDDDDDDDDDDDDDD  |
-| 第二周筆記  | DDDDDDDDDDDDDDDDD  |
-| 第三周筆記  | DDDDDDDDDDDDDDDDD  |
-| 第四周筆記  | DDDDDDDDDDDDDDDDD  |
-| 第五周筆記  | DDDDDDDDDDDDDDDDD  |
+| 第一周筆記  | [Note_1](https://github.com/kmmc2490173/WEEK1/wiki/Note_1)  |
+| 第二周筆記  | [Note_2](https://github.com/kmmc2490173/WEEK1/wiki/Note_2)|
+| 第三周筆記  | [Note_3](https://github.com/kmmc2490173/WEEK1/wiki/Note_3)|
+| 第四周筆記  | [Note_4](https://github.com/kmmc2490173/WEEK1/wiki/Note_4)|
+| 第五周筆記  | [Note_5](https://github.com/kmmc2490173/WEEK1/wiki/Note_5)|
 | 第六周筆記  | --  |
 | 第七周筆記  | --  |
-| 第八周筆記  | n6  |
-| 第一周筆記  | DDDDDDDDDDDDDDDDD  |
+| 第八周筆記  | [Note_6](https://github.com/kmmc2490173/WEEK1/wiki/Note_6)  |
+| 第一周筆記  | [Note_7](https://github.com/kmmc2490173/WEEK1/wiki/Note_7)|
 | 第一周筆記  | DDDDDDDDDDDDDDDDD  |
 | 第一周筆記  | DDDDDDDDDDDDDDDDD  |
 | 第一周筆記  | DDDDDDDDDDDDDDDDD  |
