@@ -1,0 +1,99 @@
+= BOM
+
+== 窗戶
+
+----
+window.innerHeight 瀏覽器內緣高度
+window.innerWidth 瀏覽器內緣寬度
+window.open() 開新視窗，()內放網址
+window.close() 關掉視窗，只能關閉由JS自己打開的
+window.moveTo() 移動視窗
+window.resizeTo() 重設視窗大小
+----
+
+=== 取得網頁長寬用↓
+
+----
+
+document.documentElement.clientHeight
+document.documentElement.clientWidth
+or
+document.body.clientHeight
+document.body.clientWidth
+----
+
+== 屏幕
+
+----
+常用
+screen.width
+screen.height
+screen.availWidth 可用寬度
+screen.availHeight
+screen.colorDepth
+screen.pixelDepth
+----
+
+== 窗口位置
+
+----
+window.location.href 網址
+window.location.hostname 域名
+window.location.pathname 域名後的部分
+window.location.protocol 傳輸協議
+window.location.port 連接埠
+window.location.assign() 令位置為()中內容
+----
+
+== JavaScript 彈出框
+
+----
+window.alert() 提醒視窗
+window.confirm() 詢問是否
+window.prompt() 問題及輸入
+
+用法:
+var a;
+a = window.prompt("answer")
+
+補充:"\n"為換行
+----
+
+== JavaScript Timing Events
+
+----
+setTimeout(a,b) b毫秒後執行a
+setInterval(a,b) 同上 但重複執行
+
+clearTimeout() 停止計時
+用法:
+c = setTimeout(a,b);
+clearTimeout(c);
+----
+
+== 查找元素
+
+----
+document.getElementById()
+document.getElementsByClassName()[] 取得陣列，[]中為索引值
+document.getElementsByTagName()[]
+document.querySelectorAll("p.intro") 取得class為intro的
+
+----
+
+== 更改 html
+
+----
+document.createElement(element)	創建元素
+document.removeChild(element) 刪除元素
+document.appendChild(element) 添加元素
+document.replaceChild(new, old)	替換元素
+document.write(text) 在html中寫上text(在已存在網頁使用會導致頁面清空)
+----
+
+== 更改元素CSS
+
+----
+document.getElementById().style.??? = "" ; ???如寬度、字型等屬性
+----
+
